@@ -4,6 +4,6 @@
 ## 2. Install
 ## 3. Excution Methods
 ## 4. Flow Chart
-### ![](Snake Flow Chart.jpg)
+### ![](../Desktop/Snake Flow Chart.jpg)
 ## 5. Updated Information
 ## 6. License
