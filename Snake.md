@@ -16,5 +16,6 @@ Step 5 : not step 4(path is exist), search the max path from current to Food pos
 ## 2. Install
 ## 3. Excution Methods
 ## 4. Flow Chart
+![](http://imgur.com/a/IYnYR)
 ## 5. Updated Information
 ## 6. License
