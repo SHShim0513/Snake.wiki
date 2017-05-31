@@ -32,11 +32,11 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 **Step 4** : The first SNAKE BODY part is initialized from the wall to the SNAKE body part, and the rest part is made into the path. <br>
 
 ## 2. Install
-## 3. Excution Methods
+## 3. Execution Methods
 ## 4. Flow Chart
 ## 5. Updated Information
 * Remove duplication code
 * Create menu GUI
 * Modify direction key
-* Add Annomation(comments) to code
+* Add Annotation(comments) to code
 ## 6. License
