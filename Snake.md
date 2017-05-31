@@ -23,6 +23,14 @@ This algorithm of main goal is add next direction to snake instance.
 **Step 5** : not step 4(path is exist), search the max path from current to Food position and set direction the first path <br>
 * Caution!! step 3's virtual snake and step 4's real snake's position is different, because when step 2, virtual snake is moved. <br>
 ### 4. Hamiltonian cycle
+Hamilton Cycle is a route starting from one vertex and visiting to each vertex exactly once, and then returning to the vertex that started again. <br>To find the Hamilton Cycle, use the state space tree and place a starting point at level 0. <br>It is a method to set a route so as to move to a vertex not visited after confirming whether or not the vertices adjacent to one point are visited.<br>The Hamilton Cycle is a method to find all possible paths to find the optimal path and to compare the paths with each other. <br>
+
+**Step 1** : Set the number of rows and columns as an even number <br>
+             (Hamilton Cycle is only available when the number of rows and columns is even.) <br>
+**Step 2** : If the size of the initial snake body is 3 spaces, the 3 spaces can not be passed. Change this space temporarily into a wall. <br>
+**Step 3** : Find the longest path through all the spaces in the map and change it to SNAKE BODY <br>
+**Step 4** : The first SNAKE BODY part is initialized from the wall to the SNAKE body part, and the rest part is made into the path. <br>
+
 ## 2. Install
 ## 3. Excution Methods
 ## 4. Flow Chart
