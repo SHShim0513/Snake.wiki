@@ -13,6 +13,20 @@ The shortest path is found by visiting the start node first and then searching a
 **Step 4** : Determine the parent node of each node<br>
 **Step 5** : From the destination node to the start node, parent nodes are looked upside down and the shortest path is found
 ### 2. Longest Path
+The longest path finding algorithm is NP-hard. <br>
+NP-Hard is a problem that does not have a way to get an accurate answer other than to check the number of all cases like the TSP problem.
+However, this algorithm is only approximate. <br>
+The algorithm generates the shortest path between the two points first and then extends each pair of points on the path until no extensions can be found.<br>
+
+**STEP 1** : Initialize current location as starting point <br>
+**STEP 2** : Informs the position of the current position in the specified direction and confirms the specified direction.<br><br>
+If the specified direction is left or right<br>
+**STEP 3** : After confirming whether two points in the upward direction are visited, if both points have not visited, delete the existing path and move downward. Confirm current direction and move up. The location of the path is specified first.<br>
+**STEP 4** : After confirming whether two points in the downward direction are visited, if both points have not visited, delete the existing path and move upward. Confirm current direction and move down. The location of the path is specified first.<br><br>
+If the specified direction is up or down<br>
+**STEP 5** : After confirming whether two points in the left direction are visited, if both points have not visited, delete the existing path and move to the right. Confirm current direction and move to the left. The location of the path is specified first.<br>
+**STEP 6** : After confirming whether two points in the right direction are visited, if both points have not visited, delete the existing path and move to the left. Confirm current direction and move to the right. The location of the path is specified first.<br><br>
+**STEP 7** : If the path can not be extended, the path is incremented and moved to the next position.<br>
 ### 3. Graph Based Search
 This algorithm of main goal is add next direction to snake instance. 
 
