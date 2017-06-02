@@ -48,6 +48,7 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 ## 2. Install
 ## 3. Execution Methods
 ## 4. Flow Chart
+![](https://s17.postimg.org/ubz3tf1vz/Snake_Flow_Chart.jpg)
 ## 5. Updated Information
 * Remove duplication code
 * Create menu GUI
