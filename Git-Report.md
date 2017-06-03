@@ -31,7 +31,7 @@
 ### Merge
 ![](https://github.com/Gomdoree/Snake/blob/master/img/pull_request.png)
 
-* We ruled Merge if more than two team members should give emoticon in Pull Request.
+* We ruled Merge if **more than two team members should give emoticon** in Pull Request.
 * Merge Master and Branch, then Push Master branch to remote resipotory.
 * All Merge is done locally in git.
 
