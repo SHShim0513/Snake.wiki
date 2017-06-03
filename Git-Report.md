@@ -22,4 +22,14 @@
 
 ## Clean Code
 
+1. Remove Duplicated Code
+
+2. Remove 1 line 2 statements
+
+3. Add Comments
+
 ## Add Function
+
+1. Add Menu GUI
+
+2. 
