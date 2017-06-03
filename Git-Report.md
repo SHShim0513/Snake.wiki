@@ -3,8 +3,8 @@
 * [Issues](https://github.com/Gomdoree/Snake/wiki/Git-Report#issues)
 * [MileStone](https://github.com/Gomdoree/Snake/wiki/Git-Report#MileStone)
 * [Wiki](https://github.com/Gomdoree/Snake/wiki/Git-Report#wiki)
-* [Github-Pages](https://github.com/Gomdoree/Snake/wiki/Git-Report#Github-Pages)
-* [Pull-requests](https://github.com/Gomdoree/Snake/wiki/Git-Report#Pull-requests)
+* [Github-Pages](https://github.com/Gomdoree/Snake/wiki/Git-Report#github-pages)
+* [Pull-requests](https://github.com/Gomdoree/Snake/wiki/Git-Report#pull-requests)
 
 ### Issues
 
