@@ -4,7 +4,7 @@
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
-* You can see Sample [Link](https://github.com/Gomdoree/Snake/issues/14)
+* You can see Sample in [Here](https://github.com/Gomdoree/Snake/issues/14)
 * We manage Issues with format like [Category] Title. 
 * Also, we assign 'Assignees', 'Milestone', 'Labels' to each issues
 
