@@ -17,7 +17,7 @@
 2. Branch Name
 
 3. Commit message
-![img](img/commit.png)
+![](./img/demo_AI_perfect.gif)
 
 4. Git History
 
