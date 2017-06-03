@@ -31,6 +31,7 @@
 ### Merge
 
 ### Branch Name
+![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
 
 ### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
