@@ -4,8 +4,8 @@
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
-We manage Issues with format like [Category] Title
-Also, we assign 'Assignees', 'Milestone', Labels to each issues for the purpose of managing projects efficiently
+* We manage Issues with format like [Category] Title. 
+* Also, we assign 'Assignees', 'Milestone', 'Labels' to each issues
 
 2. MileStone
 
