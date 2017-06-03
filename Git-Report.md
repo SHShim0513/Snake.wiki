@@ -1,6 +1,6 @@
 ## Github Usage
 
-1. Issues
+# Issues
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
