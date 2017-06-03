@@ -73,15 +73,15 @@
 
 ### Remove Duplicated Code
 * We replace duplicated code into function
-* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/1) under the commits.
+* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/1) under the Issues/commits.
 
 ### Remove 1 line 2 statements
 * We remove 1 line 2 statements
-* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/7) under the commits.
+* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/7) under the Issues/commits.
 
 ### Add Comments
 * We add comments to code
-* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/10) under the commits.
+* You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/10) under the Issues/commits.
 
 # Add Function
 * [Add Menu GUI](#add-menu-gui)
