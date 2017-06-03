@@ -10,9 +10,9 @@
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
+* We create **duplicated named issues** to create new branch when previous issues is merged with master.
 * Manage Issues with format like **[Category] Title**. 
 * Assign '**Assignees**', '**Milestone**', '**Labels**' to each issues.
-* We create **duplicated named issues** to create new branch when previous issues is merged with master 
 * You can see example in [here](https://github.com/Gomdoree/Snake/issues/14).
 
 ### MileStone
