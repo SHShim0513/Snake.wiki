@@ -72,5 +72,9 @@
 * [Modify Direction Key](#modify-direction-key)
 
 ### Add Menu GUI
+![](https://github.com/Gomdoree/Snake/blob/master/img/Menu_GUI.png)
+
+* We implement Menu GUI, so you can select mode before game start.
+* Previously, you should change code to select the mode.
 
 ### Modify Direction Key
