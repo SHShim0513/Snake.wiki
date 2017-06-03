@@ -12,7 +12,7 @@
 
 * Manage Issues with format like [Category] Title. 
 * Assign 'Assignees', 'Milestone', 'Labels' to each issues.
-* You can see sample in [here](https://github.com/Gomdoree/Snake/issues/14).
+* You can see example in [here](https://github.com/Gomdoree/Snake/issues/14).
 
 ### MileStone
 
@@ -34,6 +34,9 @@
 
 ### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
+
+* All Commit Messages naming #issue.
+* You can see example in [here](https://github.com/Gomdoree/Snake/commits/master).
 
 ### Git History
 
