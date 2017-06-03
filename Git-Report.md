@@ -1,10 +1,10 @@
 # Github Usage
 
-* [Issues](###Issues)
-* [MileStone](###MileStone)
-* [Wiki](#Wiki)
-* [Github-Pages](###Github-Pages)
-* [Pull-requests](###Pull-requests)
+* [Issues](https://github.com/Gomdoree/Snake/wiki/Git-Report#issues)
+* [MileStone](https://github.com/Gomdoree/Snake/wiki/Git-Report#MileStone)
+* [Wiki](https://github.com/Gomdoree/Snake/wiki/Git-Report#Wiki)
+* [Github-Pages](https://github.com/Gomdoree/Snake/wiki/Git-Report#Github-Pages)
+* [Pull-requests](https://github.com/Gomdoree/Snake/wiki/Git-Report#Pull-requests)
 
 ### Issues
 
