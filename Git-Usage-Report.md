@@ -24,6 +24,12 @@
 ### MileStone
 
 ### Wiki
+![](https://github.com/Gomdoree/Snake/blob/master/img/Wiki.png)
+
+* We write two sub-Wiki :
+    * Technical Wiki : Mainly about introducing Snake game **Algorithm**, **License** and **detailed Installation Guide**.    
+      (Readme's Installation Guide is not detailed)    
+    * Git Usage Wiki : Mainly about **how we did project**.
 
 ### Github Pages
 
