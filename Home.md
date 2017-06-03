@@ -1,4 +1,4 @@
-Welcome to the Snake wiki!
+# Welcome to the Snake wiki!
 
 Snake Wiki is consist of two sub Wikis.
 
