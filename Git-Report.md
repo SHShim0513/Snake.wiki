@@ -2,7 +2,7 @@
 
 * [Issues](https://github.com/Gomdoree/Snake/wiki/Git-Report#issues)
 * [MileStone](https://github.com/Gomdoree/Snake/wiki/Git-Report#MileStone)
-* [Wiki](https://github.com/Gomdoree/Snake/wiki/Git-Report#Wiki)
+* [Wiki](https://github.com/Gomdoree/Snake/wiki/Git-Report#wiki)
 * [Github-Pages](https://github.com/Gomdoree/Snake/wiki/Git-Report#Github-Pages)
 * [Pull-requests](https://github.com/Gomdoree/Snake/wiki/Git-Report#Pull-requests)
 
