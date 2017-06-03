@@ -74,9 +74,11 @@
 ### Add Menu GUI
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Menu_GUI.png)
 
-* We implement Menu GUI, so you can select mode before game start.  
-    * Previous : Can't move Snake when Caps Lock is on in manual mode.  
-    * Modified : Now, Can move Snake when Caps Lock is on in manual mode.
+* Implement Menu GUI, so you can select mode before game start.  
+    * Before : Must change code to change mode.
+    * After  : Before game start, can select the mode.
 
 ### Modify Direction Key
 * We fix Direction Key 
+    * Before : Can't move Snake when Caps Lock is on in manual mode.  
+    * After  : Can move Snake when Caps Lock is on in manual mode.
