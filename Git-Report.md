@@ -55,8 +55,12 @@
 * [Add Comments](#add-comments)
 
 ### Remove Duplicated Code
+* We replace duplicated code into function
+* You can see it in [this milestone](https://github.com/Gomdoree/Snake/milestone/1)
 
 ### Remove 1 line 2 statements
+* We remove 1 line 2 statements
+* You can see it in [this milestone](https://github.com/Gomdoree/Snake/milestone/7)
 
 ### Add Comments
 * We add comments to code
