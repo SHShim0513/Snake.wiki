@@ -1,6 +1,7 @@
 ## Github Usage
 
 1. Issues
+![](./img/issue.png)
 
 2. MileStone
 
@@ -17,7 +18,7 @@
 2. Branch Name
 
 3. Commit message
-
+![](./img/commit.png)
 
 4. Git History
 
