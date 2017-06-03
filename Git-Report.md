@@ -1,7 +1,7 @@
 ## Github Usage
 
 1. Issues
-![](./img/issue.png)
+![](https://github.com/Gomdoree/Snake/tree/master/images/issue.png)
 
 2. MileStone
 
@@ -18,7 +18,7 @@
 2. Branch Name
 
 3. Commit message
-![](./img/commit.png)
+![](https://github.com/Gomdoree/Snake/tree/master/images/commit.png)
 
 4. Git History
 
