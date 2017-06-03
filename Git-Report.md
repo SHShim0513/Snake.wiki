@@ -41,7 +41,7 @@
 * We ruled Branch Name as **issue/issue_#num**
 * You can see example in [here](https://github.com/Gomdoree/Snake/branches)
 
-### Commit message
+### Commit message Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
 
 * All commit messages naming **#issue** .
