@@ -38,6 +38,9 @@
 ### Git History
 
 # Clean Code
+* [Remove Duplicated Code](#remove-duplicated-code)
+* [Remove 1 line 2 statements](#remove-1-line-2-statements)
+* [Add Comments](#add-comments)
 
 ### Remove Duplicated Code
 
@@ -46,6 +49,8 @@
 ### Add Comments
 
 # Add Function
+* [Add Menu GUI](#add-menu-gui)
+* [Modify Direction Key](#modify-direction-key)
 
 ### Add Menu GUI
 
