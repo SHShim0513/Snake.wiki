@@ -10,8 +10,8 @@
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
-* Manage Issues with format like [Category] Title. 
-* Assign 'Assignees', 'Milestone', 'Labels' to each issues.
+* Manage Issues with format like **[Category] Title**. 
+* Assign '**Assignees**', '**Milestone**', '**Labels**' to each issues.
 * You can see example in [here](https://github.com/Gomdoree/Snake/issues/14).
 
 ### MileStone
@@ -38,13 +38,13 @@
 ### Branch Name
 ![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
 
-* We ruled Branch Name as issue/issue_#num
+* We ruled Branch Name as **issue/issue_#num**
 * You can see example in [here](https://github.com/Gomdoree/Snake/branches)
 
 ### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
 
-* All commit messages naming #issue.
+* All commit messages naming **#issue** .
 * You can see example in [here](https://github.com/Gomdoree/Snake/commits/master).
 
 ### Git History
