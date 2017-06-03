@@ -28,6 +28,8 @@
 ### Github Pages
 
 ### Pull requests
+![](https://github.com/Gomdoree/Snake/blob/master/img/Pull_request_list.png)
+
 * We manage Pull requests when branch is needed to merge.
 * We Integrated naming [Issues]-[branch name]-[Pull requests].
 
