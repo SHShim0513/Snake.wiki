@@ -8,7 +8,17 @@
 
 4. Github Pages
 
+5. Pull requests
+
 ## Git Usage
+
+1. Merge
+
+2. Branch Name
+
+3. Commit message
+
+4. Git History
 
 ## Clean Code
 
