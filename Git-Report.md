@@ -35,7 +35,7 @@
 ### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
 
-* All Commit Messages naming #issue.
+* All commit messages naming #issue.
 * You can see example in [here](https://github.com/Gomdoree/Snake/commits/master).
 
 ### Git History
