@@ -1,6 +1,10 @@
 # Github Usage
 
 * [Issues](#Issues)
+* [MileStone](#MileStone)
+* [Wiki](#Wiki)
+* [Github Pages](#Github Pages)
+* [Pull requests](#Pull requests)
 
 ### Issues
 
