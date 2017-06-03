@@ -31,10 +31,14 @@
 ### Merge
 ![](https://github.com/Gomdoree/Snake/blob/master/img/pull_request.png)
 
+* We ruled Merge if more than two team members should give emoticon in Pull Request.
+* Merge Master and Branch, then Push Master branch to remote resipotory.
+* All Merge is done locally in git.
+
 ### Branch Name
 ![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
 
-* We ruled Branch Name as Issue/#issue
+* We ruled Branch Name as issue/issue_#num
 * You can see example in [here](https://github.com/Gomdoree/Snake/branches)
 
 ### Commit message
