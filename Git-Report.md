@@ -23,6 +23,10 @@
 ### Pull requests
 
 # Git Usage
+* [Merge](#merge)
+* [Branch-Name](#branch-name)
+* [Commit-message](#commit-message)
+* [Git-History](#github-git-history)
 
 ### Merge
 
