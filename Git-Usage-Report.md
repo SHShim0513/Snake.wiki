@@ -22,6 +22,10 @@
 * You can see example in [here](https://github.com/Gomdoree/Snake/issues/14).
 
 ### MileStone
+![](https://github.com/Gomdoree/Snake/blob/master/img/Milestone.png)
+
+* We manage **Issues** with **Milestone**.    
+* We assign one or more issues to Milestone. 
 
 ### Wiki
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Wiki.png)
