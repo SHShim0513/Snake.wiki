@@ -50,8 +50,9 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 ## 4. Flow Chart
 ![](https://s17.postimg.org/ubz3tf1vz/Snake_Flow_Chart.jpg)
 ## 5. Updated Information
-* Remove duplication code
+* Remove duplicate code
 * Create menu GUI
 * Modify direction key
 * Add Annotation(comments) to code
+* Make clear statement in code
 ## 6. License
