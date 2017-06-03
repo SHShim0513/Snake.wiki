@@ -8,35 +8,35 @@
 * Also, we assign 'Assignees', 'Milestone', 'Labels' to each issues
 * You can see sample in [here](https://github.com/Gomdoree/Snake/issues/14)
 
-## MileStone
+### MileStone
 
-## Wiki
+### Wiki
 
-## Github Pages
+### Github Pages
 
-## Pull requests
+### Pull requests
 
 # Git Usage
 
-## Merge
+### Merge
 
-## Branch Name
+### Branch Name
 
-## Commit message
+### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
 
-## Git History
+### Git History
 
 # Clean Code
 
-## Remove Duplicated Code
+### Remove Duplicated Code
 
-## Remove 1 line 2 statements
+### Remove 1 line 2 statements
 
-## Add Comments
+### Add Comments
 
 # Add Function
 
-## Add Menu GUI
+### Add Menu GUI
 
-## Modify Direction Key
+### Modify Direction Key
