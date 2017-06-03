@@ -1,10 +1,12 @@
-# Contents
+# **Git Report**
+
+## Contents
 * [Github Usage](#github-usage)
 * [Git Usage](#git-usage)
 * [Clean Code](#clean-code)
 * [Add Function](#add-function)
 
-# Github Usage
+## Github Usage
 
 * [Issues](#issues)
 * [MileStone](#milestone)
@@ -31,7 +33,7 @@
 * We manage Pull requests when branch is needed to merge.
 * We Integrated naming [Issues]-[branch name]-[Pull requests].
 
-# Git Usage
+## Git Usage
 * [Merge Policy](#merge-policy)
 * [Branch Name Policy](#branch-name-policy)
 * [Commit message Policy](#commit-message-policy)
@@ -58,7 +60,7 @@
 
 ### Git History
 
-# Clean Code
+## Clean Code
 * [Remove Duplicated Code](#remove-duplicated-code)
 * [Remove 1 line 2 statements](#remove-1-line-2-statements)
 * [Add Comments](#add-comments)
@@ -75,7 +77,7 @@
 * We add comments to code
 * You can see it in [this milestone](https://github.com/Gomdoree/Snake/milestone/10)
 
-# Add Function
+## Add Function
 * [Add Menu GUI](#add-menu-gui)
 * [Modify Direction Key](#modify-direction-key)
 
