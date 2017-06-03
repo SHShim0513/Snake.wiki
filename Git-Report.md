@@ -3,8 +3,8 @@
 * [Issues](#issues)
 * [MileStone](#milestone)
 * [Wiki](#wiki)
-* [Github-Pages](#github-pages)
-* [Pull-requests](#pull-requests)
+* [Github Pages](#github-pages)
+* [Pull requests](#pull-requests)
 
 ### Issues
 
@@ -24,9 +24,9 @@
 
 # Git Usage
 * [Merge](#merge)
-* [Branch-Name](#branch-name)
-* [Commit-message](#commit-message)
-* [Git-History](#github-git-history)
+* [Branch Name](#branch-name)
+* [Commit message](#commit-message)
+* [Git History](#git-history)
 
 ### Merge
 
