@@ -22,6 +22,8 @@
 ### Github Pages
 
 ### Pull requests
+* We manage Pull requests when branch is needed to merge.
+* We Integrated naming [Issues]-[branch name]-[Pull requests].
 
 # Git Usage
 * [Merge Policy](#merge-policy)
