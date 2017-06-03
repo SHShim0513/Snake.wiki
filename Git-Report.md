@@ -29,9 +29,13 @@
 * [Git History](#git-history)
 
 ### Merge
+![](https://github.com/Gomdoree/Snake/blob/master/img/pull_request.png)
 
 ### Branch Name
 ![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
+
+* We ruled Branch Name as Issue/#issue
+* You can see example in [here](https://github.com/Gomdoree/Snake/branches)
 
 ### Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
