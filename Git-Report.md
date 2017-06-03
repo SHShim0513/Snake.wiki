@@ -60,7 +60,7 @@
 
 ### Add Comments
 * We add comments to code
-* You can see it in this [milestone](https://github.com/Gomdoree/Snake/milestone/10)
+* You can see it in [this milestone](https://github.com/Gomdoree/Snake/milestone/10)
 
 # Add Function
 * [Add Menu GUI](#add-menu-gui)
