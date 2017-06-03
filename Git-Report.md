@@ -1,42 +1,42 @@
-## Github Usage
+# Github Usage
 
-# Issues
+## Issues
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
 
-* You can see sample in [here](https://github.com/Gomdoree/Snake/issues/14)
 * We manage Issues with format like [Category] Title. 
 * Also, we assign 'Assignees', 'Milestone', 'Labels' to each issues
+* You can see sample in [here](https://github.com/Gomdoree/Snake/issues/14)
 
-2. MileStone
+## MileStone
 
-3. Wiki
+## Wiki
 
-4. Github Pages
+## Github Pages
 
-5. Pull requests
+## Pull requests
 
-## Git Usage
+# Git Usage
 
-1. Merge
+## Merge
 
-2. Branch Name
+## Branch Name
 
-3. Commit message
+## Commit message
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
 
-4. Git History
+## Git History
 
-## Clean Code
+# Clean Code
 
-1. Remove Duplicated Code
+## Remove Duplicated Code
 
-2. Remove 1 line 2 statements
+## Remove 1 line 2 statements
 
-3. Add Comments
+## Add Comments
 
-## Add Function
+# Add Function
 
-1. Add Menu GUI
+## Add Menu GUI
 
-2. Modify Direction Key
+## Modify Direction Key
