@@ -23,19 +23,19 @@
 ### Pull requests
 
 # Git Usage
-* [Merge](#merge)
-* [Branch Name](#branch-name)
-* [Commit message](#commit-message)
+* [Merge Policy](#merge-policy)
+* [Branch Name Policy](#branch-name-policy)
+* [Commit message Policy](#commit-message-policy)
 * [Git History](#git-history)
 
-### Merge
+### Merge Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/pull_request.png)
 
 * We ruled Merge if **more than two team members should give emoticon** in Pull Request.
 * Merge Master and Branch, then Push Master branch to remote resipotory.
 * All Merge is done locally in git.
 
-### Branch Name
+### Branch Name Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
 
 * We ruled Branch Name as **issue/issue_#num**
