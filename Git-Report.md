@@ -32,4 +32,4 @@
 
 1. Add Menu GUI
 
-2. 
+2. Modify Direction Key
