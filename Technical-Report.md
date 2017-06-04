@@ -48,24 +48,24 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 ## 2. Install
 
 1. Downloed [CMake](https://cmake.org/download/)
-   
+
 CMake is a build support system for multi-platform, easy to use and easy to manage
 
 Download the appropriate file according to your platform type(Unix/Linux/Windows).
 
-2. Generate build files using the commands below.
-  
-   $ mkdir build
-   $ cd build
-   $ cmake ..
+2. Generate build files using the commands below
 
-3. Build files will be generated in the build directory based on your operating system. 
+  $ mkdir build
+  $ cd build
+  $ cmake ..
+
+3. Build files will be generated in the build directory based on your operating system.
    Use them to build this project.
 
-   Linux   : Makefile
-   OS X    : Makefile
-   Windows : Visual Studio Project
-
+   Linux    : Makefile
+   OS X     : Makefile
+   Windows  : Visual Studio Projext
+ 
 4. Run clone or download the code from github.
 
 ## 3. Execution Methods
