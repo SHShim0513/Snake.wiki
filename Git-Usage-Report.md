@@ -128,8 +128,6 @@
 ### Add Menu GUI
 ![](https://s9.postimg.org/btz2jrpa7/menu.jpg)
 
-***
-
 * Implement Menu GUI, so you can select mode before game start.  
     * Before : Must change code to change mode.
     * After  : Before game start, can select the mode.
