@@ -74,6 +74,7 @@ If the snake's head touches the yellow prey, the snake will eat food and the bod
 * Add Annotation(comments) to code
 * Make clear statement in code
 ## 6. License
+![](https://s22.postimg.org/w4kohlkvl/License.png)
 MIT License
 
 Copyright (c) 2016 Steven Liu
