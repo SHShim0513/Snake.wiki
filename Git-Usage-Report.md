@@ -126,7 +126,7 @@
 ***
 
 ### Add Menu GUI
-![](https://github.com/Gomdoree/Snake/blob/master/img/Menu_GUI.png)
+![](https://s9.postimg.org/btz2jrpa7/menu.jpg)
 
 ***
 
