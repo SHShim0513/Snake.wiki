@@ -47,6 +47,24 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 
 ## 2. Install
 ## 3. Execution Methods
+Run clone or download from github. <br>
+When you execute it, the menu screen is displayed. <br><br>
+If you enter 1, the Snake Game is executed.<br>
+If you enter 2, show the Shortest Path algorithm.<br>
+If you enter 3, show the Longest Path algorithm.<br>
+If you enter 4, show the Hamiltonian Cycle algorithm.<br>
+If you enter 5, AI mode Snake Game is executed.<br>
+If you enter another number, the game ends.<br>
+
+When Snake game is executed (when you enter 1)<br>
+'A' or 'a' => Snake moves to the left. <br>
+'D' or 'd' => Snake moves to the right.<br>
+'S' or 's' => Snake moves downwards.<br>
+'W' or 'w' => Snake moves upwards. <br>
+Space => Snake can pause / resume.<br>
+Esc => The game ends. <br><br>
+If the snake's head touches the yellow prey, the snake will eat food and the body of the snake increases. When the snake crashes into the wall, the game ends.
+
 ## 4. Flow Chart
 ![](https://s17.postimg.org/ubz3tf1vz/Snake_Flow_Chart.jpg)
 ## 5. Updated Information
