@@ -4,6 +4,8 @@
 * [Clean Code](#clean-code)
 * [Add Function](#add-function)
 
+***
+
 # Github Usage
 
 * [Issues](#issues)
