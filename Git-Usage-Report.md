@@ -12,6 +12,8 @@
 * [Github Pages](#github-pages)
 * [Pull requests](#pull-requests)
 
+***
+
 ### Issues
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/issue.png)
@@ -21,11 +23,15 @@
 * Assign '**Assignees**', '**Milestone**', '**Labels**' to each issues.
 * You can see example in [here](https://github.com/Gomdoree/Snake/issues/14).
 
+***
+
 ### MileStone
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Milestone.png)
 
 * We manage **Issues** with **Milestone**.    
 * We assign one or more issues to Milestone. 
+
+***
 
 ### Wiki
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Wiki.png)
@@ -35,7 +41,11 @@
       (Readme's Installation Guide is not detailed)    
     * Git Usage Wiki : Mainly about **how we did project**.
 
+***
+
 ### Github Pages
+
+***
 
 ### Pull requests
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Pull_request_list.png)
@@ -43,11 +53,15 @@
 * We manage Pull requests when branch is needed to merge.
 * We Integrated naming [Issues]-[branch name]-[Pull requests].
 
+***
+
 # Git Usage
 * [Merge Policy](#merge-policy)
 * [Branch Name Policy](#branch-name-policy)
 * [Commit message Policy](#commit-message-policy)
 * [Git History](#git-history)
+
+***
 
 ### Merge Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/pull_request.png)
@@ -56,11 +70,15 @@
 * Merge Master and Branch, then Push Master branch to remote resipotory.
 * All Merge is done locally in git.
 
+***
+
 ### Branch Name Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/branch.png)
 
 * We ruled Branch Name as **issue/issue_#num**
 * You can see example in [here](https://github.com/Gomdoree/Snake/branches)
+
+***
 
 ### Commit message Policy
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit.png)
@@ -68,37 +86,57 @@
 * All commit messages naming **#issue** .
 * You can see example in [here](https://github.com/Gomdoree/Snake/commits/master).
 
+***
+
 ### Git History
+
+***
 
 # Clean Code
 * [Remove Duplicated Code](#remove-duplicated-code)
 * [Remove 1 line 2 statements](#remove-1-line-2-statements)
 * [Add Comments](#add-comments)
 
+***
+
 ### Remove Duplicated Code
 * We replace duplicated code into function
 * You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/1) under the Issues/commits.
+
+***
 
 ### Remove 1 line 2 statements
 * We remove 1 line 2 statements
 * You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/7) under the Issues/commits.
 
+***
+
 ### Add Comments
 * We add comments to code
 * You can see changes in [this milestone](https://github.com/Gomdoree/Snake/milestone/10) under the Issues/commits.
+
+***
 
 # Add Function
 * [Add Menu GUI](#add-menu-gui)
 * [Modify Direction Key](#modify-direction-key)
 
+***
+
 ### Add Menu GUI
 ![](https://github.com/Gomdoree/Snake/blob/master/img/Menu_GUI.png)
+
+***
 
 * Implement Menu GUI, so you can select mode before game start.  
     * Before : Must change code to change mode.
     * After  : Before game start, can select the mode.
 
+***
+
 ### Modify Direction Key
 * We fix Direction Key 
     * Before : Can't move Snake when Caps Lock is on in manual mode.  
     * After  : Can move Snake when Caps Lock is on in manual mode.
+
+***
