@@ -46,28 +46,19 @@ Hamilton Cycle is a route starting from one vertex and visiting to each vertex e
 **Step 4** : The first SNAKE BODY part is initialized from the wall to the SNAKE body part, and the rest part is made into the path. <br>
 
 ## 2. Install
-
-1. Downloed [CMake](https://cmake.org/download/)
-
-CMake is a build support system for multi-platform, easy to use and easy to manage
-
-Download the appropriate file according to your platform type(Unix/Linux/Windows).
-
-2. Generate build files using the commands below
-
-$ mkdir build
-$ cd build
-$ cmake ..
-
-3. Build files will be generated in the build directory based on your operating system.
-   Use them to build this project.
-
-Linux    : Makefile
-OS X     : Makefile
-Windows  : Visual Studio Projext
- 
-4. Run clone or download the code from github.
-
+1. Downloed [CMake](https://cmake.org/download/) <br>
+CMake is a build support system for multi-platform, easy to use and easy to manage <br>
+Download the appropriate file according to your platform type(Unix/Linux/Windows). <br><br>
+2. Generate build files using the commands below <br>
+$ mkdir build <br>
+$ cd build <br>
+$ cmake ..<br> <br>
+3. Build files will be generated in the build directory based on your operating system. <br>
+   Use them to build this project. <br>
+Linux    : Makefile <br>
+OS X     : Makefile <br>
+Windows  : Visual Studio Projext (Only executable after 2011 version) <br> <br>
+4. Run clone or download the code from github. <br>
 ## 3. Execution Methods
 Run clone or download from github. <br>
 When you execute it, the menu screen is displayed. <br><br>
