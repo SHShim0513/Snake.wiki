@@ -49,7 +49,7 @@
 ![](https://github.com/Gomdoree/Snake/blob/master/img/homepage.png)
 
 * We create homepage to introduce Snake Game.
-* It can be accessable in main repository page :  
+* It can be accessable in main repository page :    
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/access_homepage.png)
 
