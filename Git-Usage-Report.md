@@ -68,7 +68,7 @@
 * [Merge Policy](#merge-policy)
 * [Branch Name Policy](#branch-name-policy)
 * [Commit message Policy](#commit-message-policy)
-* [Git History](#git-history)
+* [Merge Procedure Policy in Git](#merge-procedure-policy-in-git)
 
 ***
 
@@ -97,13 +97,13 @@
 
 ***
 
-### Git History
+### Merge Procedure Policy in Git
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit_information.png)
 
 * Above image is our Merge Log.
-* We ruled to follow following Merge rule :    
+* We ruled to follow below Merge rule :    
 
-    * Fetch & Merge -> Create new branch -> Modify some code in branch -> Merge with Master -> Fetch & Merge -> Push
+    * Fetch & Merge -> Create new branch -> Modify some code -> Merge with Master -> Fetch & Merge -> Push
 
 * We followed above rule almostly, but there are some exceptions. 
 
