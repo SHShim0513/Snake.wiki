@@ -68,7 +68,7 @@
 * [Merge Policy](#merge-policy)
 * [Branch Name Policy](#branch-name-policy)
 * [Commit message Policy](#commit-message-policy)
-* [Merge Procedure Policy in Git](#merge-procedure-policy-in-git)
+* [Merge History](#merge-history)
 
 ***
 
@@ -77,7 +77,7 @@
 
 * We ruled Merge if **more than two team members should give emoticon** in Pull Request.
 * Merge Master and Branch, then Push Master branch to remote resipotory.
-* All Merge is done locally in git.
+* All Merge is done locally in Git.
 
 ***
 
@@ -97,15 +97,15 @@
 
 ***
 
-### Merge Procedure Policy in Git
+### Merge History
 ![](https://github.com/Gomdoree/Snake/blob/master/img/commit_information.png)
 
-* Above image is our Merge Log.
+* Above image is our Merge History.
 * We ruled to follow below Merge rule :    
 
     * Fetch & Merge -> Create new branch -> Modify some code -> Merge with Master -> Fetch & Merge -> Push
 
-* We followed above rule almostly, but there are some exceptions. 
+* We followed above rule almost, but there are some exception. 
 
 ***
 
