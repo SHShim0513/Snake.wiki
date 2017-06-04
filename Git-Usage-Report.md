@@ -49,6 +49,7 @@
 ![](https://github.com/Gomdoree/Snake/blob/master/img/homepage.png)
 
 * We create homepage to introduce Snake Game.
+
 * It can be accessable in main repository page :    
 
 ![](https://github.com/Gomdoree/Snake/blob/master/img/access_homepage.png)
@@ -97,6 +98,14 @@
 ***
 
 ### Git History
+![](https://github.com/Gomdoree/Snake/blob/master/img/commit_information.png)
+
+* Above image is our Merge Log.
+* We ruled to follow following Merge rule :    
+
+    * Fetch & Merge -> Create new branch -> Modify some code in branch -> Merge with Master -> Fetch & Merge -> Push
+
+* We followed above rule almostly, but there are some exceptions. 
 
 ***
 
